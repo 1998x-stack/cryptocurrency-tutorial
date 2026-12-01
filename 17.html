@@ -67,11 +67,12 @@
        ↓
 5. 12个或24个英语单词 = 你的助记词
        ↓
-6. 助记词 → PBKDF2(密码"mnemonic" + 可选passphrase)
+6. 助记词 → PBKDF2
+     密码为 mnemonic，可选 passphrase
        ↓
 7. 512-bit种子（seed）
        ↓
-8. 种子 → HMAC-SHA512 → 主私钥（master private key）
+8. 种子 → HMAC-SHA512 → 主私钥
        ↓
 9. 主公钥 → 分层确定性派生 → 无数子密钥和地址
 </code></pre>
